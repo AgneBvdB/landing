@@ -1,0 +1,26 @@
+.footer {
+  background-color: #415a77;
+  margin-top: 8em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #e0e1dd;
+}
+
+.socials {
+  align-items: center;
+  justify-content: space-evenly;
+  list-style-type: none;
+  padding: 0;
+}
+
+li a {
+  margin: 4px;
+  text-decoration: none;
+  color: #e0e1dd;
+  font-size: 2em;
+}
+
+li a:hover {
+  color: #0d1b2a;
+}

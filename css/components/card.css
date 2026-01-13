@@ -1,0 +1,31 @@
+.card {
+  width: 30%;
+  height: 20em;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  background-color: #f6f7f4;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 500px) {
+  .card {
+      width: 90%;
+  }
+}
+@media (max-width: 900px) {
+  .card {
+      width: 45%;
+  }
+}
+
+.card img {
+  height: 8em;
+  padding: 4px;
+}
+
+.cards-container {
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
